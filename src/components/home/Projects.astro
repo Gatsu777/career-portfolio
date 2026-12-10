@@ -2,7 +2,7 @@
 import projects from "../../data/projects.json";
 ---
 
-<section class="projects-section">
+<section class="projects-section" id="projets">
 
     <div class="section-heading">
 
@@ -27,7 +27,7 @@ import projects from "../../data/projects.json";
             .filter(project => project.featured)
             .map(project => (
 
-            <article class="project-card">
+            <article class="project-card" id={`project-${project.id}`}>
 
                 <div class="project-card-header">
 
@@ -42,7 +42,9 @@ import projects from "../../data/projects.json";
                 </div>
 
                 <h3>
-                    {project.title}
+                    <a class="project-title-link" href={`/projets/${project.id}/`}>
+                        {project.title}
+                    </a>
                 </h3>
 
                 <p class="project-company">
@@ -70,6 +72,10 @@ import projects from "../../data/projects.json";
                     </ul>
 
                 </div>
+
+                <a class="project-detail-link" href={`/projets/${project.id}/`}>
+                    Consulter le détail →
+                </a>
 
             </article>
 

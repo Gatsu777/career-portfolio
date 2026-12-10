@@ -2,33 +2,109 @@
   {
     "id": "ensase",
     "company": "ENSASE",
-    "title": "Responsable des Systèmes d'Information",
+    "title": "Responsable du service Informatique, multimédia et reprographie",
     "location": "Saint-Étienne",
-    "start": "2024",
+    "start": "Février 2024",
     "end": "Aujourd'hui",
-    "description": "Pilotage de la stratégie numérique, des infrastructures, de la cybersécurité et des projets de transformation du système d'information.",
-    "projects": [
-      "Migration Nextcloud",
-      "Migration Proxmox VE 8",
-      "Déploiement Stormshield",
-      "Migration GLPI 11",
-      "Microsoft 365 / Entra ID"
+    "responsibilities": [
+      "Encadrement d'une équipe de 5 personnes",
+      "Supervision des activités d'exploitation et de sécurité",
+      "Modernisation et sécurisation des infrastructures systèmes et réseaux",
+      "Mise en place outil HelpDesk GLPI",
+      "Mise à niveau téléphonie fixe (Xivo)",
+      "Gestion budgétaire et pilotage des prestataires",
+      "Mise à niveau des infrastructures systèmes et réseaux (Proxmox, HP Procurve)",
+      "Administration systèmes et réseaux (Proxmox, serveurs Linux, switches, applicatifs, etc...)"
     ]
   },
   {
-    "id": "sigvaris",
-    "company": "SIGVARIS",
-    "title": "Responsable IT",
-    "location": "Andrézieux-Bouthéon",
-    "start": "2014",
-    "end": "2024",
-    "description": "Pilotage de l'infrastructure informatique et des projets internationaux.",
-    "projects": [
-      "ERP",
-      "Téléphonie",
-      "VMware",
-      "Kiamo",
-      "Microsoft 365"
+    "id": "locam",
+    "company": "LOCAM",
+    "title": "Responsable Infrastructure et Sécurité Informatique",
+    "location": "Saint-Étienne",
+    "start": "Mars 2023",
+    "end": "Juin 2023",
+    "responsibilities": [
+      "Encadrement d'une équipe de 7 personnes",
+      "Gestion de la partie infrastructure et sécurité informatique",
+      "Accompagnement au changement de l'AS400",
+      "Migration du serveur de messagerie Microsoft Exchange local vers un mode hybride Azure / On Premise",
+      "Migration de serveurs applicatifs 2012 vers 2019",
+      "Suivi de l'infrastructure globale répartie entre deux partenaires + infrastructure locale sur site"
     ]
+  },
+  {
+    "id": "mairie-andrezieux-boutheon",
+    "company": "Mairie Andrézieux-Bouthéon",
+    "title": "Responsable des systèmes d'information",
+    "location": "Andrézieux-Bouthéon",
+    "start": "Juin 2022",
+    "end": "Février 2023",
+    "responsibilities": [
+      "Encadrement de l'équipe informatique composé de 3 personnes",
+      "Gestion budgétaire et pilotage des prestataires",
+      "Déploiement Fibre support du système de vidéoprotection de la ville.",
+      "Migration du système de messagerie On Premise vers Microsoft O365."
+    ]
+  },
+  {
+    "id": "gatsu-tv",
+    "company": "Gatsu TV",
+    "title": "Auto-Entrepreneur",
+    "location": "Saint-Étienne",
+    "start": "Janvier 2021",
+    "end": "Avril 2022",
+    "responsibilities": [
+      "Création et animation d'une chaîne YouTube et Twitch sur :",
+      "Informatique : création de tutoriels, tests matériels, entraide",
+      "Jeux de stratégie en ligne : échecs, Hearthstone, League Of Legends"
+    ]
+  },
+  {
+    "id": "sigvaris-responsable-informatique",
+    "company": "Sigvaris",
+    "title": "Responsable informatique",
+    "location": "Saint-Just-Saint-Rambert",
+    "start": "Avril 2014",
+    "end": "Mars 2020",
+    "responsibilities": [
+      "Mise en œuvre de politiques de sécurité et continuité d'activité",
+      "Participation à la gouvernance SI et à la transformation numérique du groupe",
+      "Encadrement de 7 personnes dans un environnement multisite international",
+      "Gestion d'une trentaine de prestataires externes",
+      "Gestion du SI en accord avec la direction stratégique du groupe",
+      "Gestion du budget IT (~1 M€)",
+      "Migration des applications bureautiques vers Microsoft Office 365",
+      "Migration d'applications hébergées en datacenter vers cloud Microsoft ou en hébergement local selon les contraintes techniques.",
+      "Mise en place de l'outil SCCM et Intune",
+      "Participation au projet de migration de l'ERP groupe SAP vers Microsoft Dynamics 365"
+    ]
+  },
+  {
+    "id": "sigvaris-coordinateur",
+    "company": "Sigvaris",
+    "title": "Coordinateur Informatique",
+    "location": "Saint-Just-Saint-Rambert",
+    "start": "2012",
+    "end": "2014",
+    "responsibilities": []
+  },
+  {
+    "id": "sigvaris-administrateur-systemes-reseaux",
+    "company": "Sigvaris",
+    "title": "Administrateur systèmes et réseaux",
+    "location": "Saint-Just-Saint-Rambert",
+    "start": "2009",
+    "end": "2012",
+    "responsibilities": []
+  },
+  {
+    "id": "sigvaris-technicien-systemes-reseaux",
+    "company": "Sigvaris",
+    "title": "Technicien systèmes et réseaux",
+    "location": "Saint-Just-Saint-Rambert",
+    "start": "2007",
+    "end": "2009",
+    "responsibilities": []
   }
 ]

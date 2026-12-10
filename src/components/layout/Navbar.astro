@@ -1,8 +1,12 @@
-<nav class="navbar">
+---
+import profile from "../../data/profile.json";
+---
+
+<nav class="navbar" aria-label="Navigation principale">
 
 <div class="logo">
 
-Nicolas ETIENNE
+{profile.name}
 
 </div>
 
@@ -10,13 +14,11 @@ Nicolas ETIENNE
 
 <li><a href="/">Accueil</a></li>
 
-<li><a href="#">Expériences</a></li>
+<li><a href="/#experiences">Expériences</a></li>
 
-<li><a href="#">Projets</a></li>
+<li><a href="/#projets">Projets</a></li>
 
-<li><a href="#">Technologies</a></li>
-
-<li><a href="#">Contact</a></li>
+<li><a href="/#technologies">Technologies</a></li>
 
 </ul>
 

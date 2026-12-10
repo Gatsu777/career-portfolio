@@ -1,0 +1,68 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Navbar from "../../components/layout/Navbar.astro";
+import Footer from "../../components/layout/Footer.astro";
+import projects from "../../data/projects.json";
+
+export function getStaticPaths() {
+  return projects.filter((project) => project.featured).map((project) => ({
+    params: { id: project.id },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+---
+
+<BaseLayout title={`${project.title} — Career Atlas`} description={project.description}>
+  <Navbar />
+
+  <main class="project-detail" id="main-content">
+    <a class="back-link" href="/#projets">← Retour aux projets</a>
+
+    <header class="project-detail-header">
+      <span class="section-label">{project.category}</span>
+      <div class="project-card-header">
+        <p class="project-company">{project.company}</p>
+        <span class="project-status">{project.status}</span>
+      </div>
+      <h1>{project.title}</h1>
+      <p class="project-description">{project.description}</p>
+    </header>
+
+    <div class="project-detail-grid">
+      <section class="project-detail-block">
+        <h2>Contexte</h2>
+        <p>{project.context}</p>
+      </section>
+
+      <section class="project-detail-block">
+        <h2>Rôle</h2>
+        <p>{project.role}</p>
+      </section>
+
+      <section class="project-detail-block project-detail-wide">
+        <h2>Principales actions</h2>
+        <ul class="project-highlights-list">
+          {project.highlights.map((highlight) => <li>{highlight}</li>)}
+        </ul>
+      </section>
+
+      <section class="project-detail-block">
+        <h2>Technologies</h2>
+        <ul class="detail-tag-list">
+          {project.technologies.map((technology) => <li>{technology}</li>)}
+        </ul>
+      </section>
+
+      <section class="project-detail-block">
+        <h2>Compétences associées</h2>
+        <ul class="detail-tag-list">
+          {project.skills.map((skill) => <li>{skill}</li>)}
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <Footer />
+</BaseLayout>

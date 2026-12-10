@@ -1,30 +1,36 @@
 ---
 import "../styles/global.css";
+import profile from "../data/profile.json";
 
 interface Props {
   title?: string;
+  description?: string;
 }
 
-const { title = "IT Career Atlas" } = Astro.props;
+const {
+  title = profile.name,
+  description = `${profile.job} — ${profile.tagline}`,
+} = Astro.props;
 ---
 
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
-
-<meta charset="UTF-8" />
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-<title>{title}</title>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#0b1323" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <title>{title}</title>
 </head>
 
 <body>
-
-<slot />
-
+  <a class="skip-link" href="#main-content">Aller au contenu</a>
+  <slot />
 </body>
 
 </html>

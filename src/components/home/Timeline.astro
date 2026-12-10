@@ -2,7 +2,7 @@
 import experiences from "../../data/experiences.json";
 ---
 
-<section class="timeline">
+<section class="timeline" id="experiences">
 
     <h2>Parcours professionnel</h2>
 
@@ -12,7 +12,7 @@ import experiences from "../../data/experiences.json";
 
             <div class="timeline-year">
 
-                {experience.start}
+                {experience.start.match(/\d{4}/)?.[0] ?? experience.start}
 
             </div>
 
@@ -25,12 +25,18 @@ import experiences from "../../data/experiences.json";
                 <p>{experience.location}</p>
 
                 <p class="timeline-period">
-
-                    {experience.start} — {experience.end}
-
+                    {experience.end === "Aujourd'hui"
+                        ? `Depuis ${experience.start}`
+                        : `${experience.start} — ${experience.end}`}
                 </p>
 
-                <p>{experience.description}</p>
+                {experience.responsibilities.length > 0 && (
+                    <ul class="timeline-responsibilities">
+                        {experience.responsibilities.map((responsibility) => (
+                            <li>{responsibility}</li>
+                        ))}
+                    </ul>
+                )}
 
             </div>
 

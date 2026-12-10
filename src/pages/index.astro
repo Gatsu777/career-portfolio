@@ -5,26 +5,18 @@ import Footer from "../components/layout/Footer.astro";
 import Dashboard from "../components/home/Dashboard.astro";
 import Timeline from "../components/home/Timeline.astro";
 import Projects from "../components/home/Projects.astro";
+import Technologies from "../components/home/Technologies.astro";
+import profile from "../data/profile.json";
 ---
 
-<BaseLayout title="Nicolas ETIENNE">
+<BaseLayout title={profile.name}>
 
 <Navbar />
 
-<main style="padding:80px;text-align:center;">
-
-<h1 style="font-size:64px;">
-
-Nicolas ETIENNE
-
-</h1>
-
-<p style="margin-top:20px;font-size:22px;">
-
-Responsable des Systèmes d'Information
-
-</p>
-
+<main class="hero" id="main-content">
+  <h1>{profile.name}</h1>
+  <p>{profile.job}</p>
+  <p class="hero-tagline">{profile.tagline}</p>
 </main>
 
 <Dashboard />
@@ -32,6 +24,8 @@ Responsable des Systèmes d'Information
 <Timeline />
 
 <Projects />
+
+<Technologies />
 
 <Footer />
 
