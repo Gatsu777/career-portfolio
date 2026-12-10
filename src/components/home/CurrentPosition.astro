@@ -2,6 +2,7 @@
 import experiences from "../../data/experiences.json";
 
 const currentPosition = experiences.find((experience) => experience.end === "Aujourd'hui");
+const base = `${import.meta.env.BASE_URL}/`;
 ---
 
 <section class="panel">
@@ -21,7 +22,7 @@ const currentPosition = experiences.find((experience) => experience.end === "Auj
         </>
     )}
 
-    <a href="/#experiences" class="button">
+    <a href={`${base}#experiences`} class="button">
         En savoir plus →
     </a>
 

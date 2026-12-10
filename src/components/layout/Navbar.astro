@@ -1,5 +1,6 @@
 ---
 import profile from "../../data/profile.json";
+const base = `${import.meta.env.BASE_URL}/`;
 ---
 
 <nav class="navbar" aria-label="Navigation principale">
@@ -12,13 +13,13 @@ import profile from "../../data/profile.json";
 
 <ul>
 
-<li><a href="/">Accueil</a></li>
+<li><a href={base}>Accueil</a></li>
 
-<li><a href="/#experiences">Expériences</a></li>
+<li><a href={`${base}#experiences`}>Expériences</a></li>
 
-<li><a href="/#projets">Projets</a></li>
+<li><a href={`${base}#projets`}>Projets</a></li>
 
-<li><a href="/#technologies">Technologies</a></li>
+<li><a href={`${base}#technologies`}>Technologies</a></li>
 
 </ul>
 

@@ -12,13 +12,14 @@ export function getStaticPaths() {
 }
 
 const { project } = Astro.props;
+const base = `${import.meta.env.BASE_URL}/`;
 ---
 
 <BaseLayout title={`${project.title} — Career Atlas`} description={project.description}>
   <Navbar />
 
   <main class="project-detail" id="main-content">
-    <a class="back-link" href="/#projets">← Retour aux projets</a>
+    <a class="back-link" href={`${base}#projets`}>← Retour aux projets</a>
 
     <header class="project-detail-header">
       <span class="section-label">{project.category}</span>
